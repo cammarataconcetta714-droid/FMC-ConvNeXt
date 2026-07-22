@@ -1,0 +1,8 @@
+{
+  "source_csv": "data/source/source.csv",
+  "source_img_dir": "data/source/images",
+  "target1_csv": "data/target1/target1.csv",
+  "target1_img_dir": "data/target1/images",
+  "target2_csv": "data/target2/target2.csv",
+  "target2_img_dir": "data/target2/images"
+}
