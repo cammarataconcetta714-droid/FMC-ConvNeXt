@@ -1,34 +1,26 @@
-# Python cache and local environments
 __pycache__/
-*.py[cod]
+*.pyc
+*.pyo
 .venv/
 venv/
-
-# Local data and tabular measurements
-data/
-dataset/
-datasets/
-images/
-*.csv
-*.xls
-*.xlsx
-
-# Models and experiment outputs
 *.pth
 *.pt
 *.ckpt
 *.log
-outputs/
-results/
-checkpoints/
-runs/
-
-# Local configuration and credentials
+/data/
+/dataset/
+/datasets/
+/images/
+/outputs/
+/results/
+/checkpoints/
+/runs/
+*.csv
+*.xls
+*.xlsx
 .env
 .env.*
 configs/paths.local.json
-
-# Editors and operating systems
 .vscode/
 .idea/
 .DS_Store
